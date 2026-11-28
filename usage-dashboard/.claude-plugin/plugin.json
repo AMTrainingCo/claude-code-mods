@@ -1,0 +1,7 @@
+{
+  "name": "usage-dashboard",
+  "version": "0.1.0",
+  "description": "A live pane and status line showing cost, context, rate limits and tokens by model",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}

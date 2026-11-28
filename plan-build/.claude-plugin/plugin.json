@@ -1,0 +1,7 @@
+{
+  "name": "plan-build",
+  "version": "0.1.0",
+  "description": "/plan-build <task>: an Opus planner writes the plan, a Sonnet builder carries it out, the planner reviews the result",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}

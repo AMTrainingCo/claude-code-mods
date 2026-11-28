@@ -1,0 +1,7 @@
+{
+  "name": "model-gatekeeper",
+  "version": "0.1.0",
+  "description": "Sends easy prompts to a cheaper model (Haiku) and keeps hard ones on the session's model",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
