@@ -1,0 +1,9 @@
+{
+  "name": "claude-code-mods",
+  "owner": { "name": "AMTrainingCo" },
+  "plugins": [
+    { "name": "model-gatekeeper", "source": "./model-gatekeeper", "description": "Routes easy prompts to Haiku" },
+    { "name": "plan-build", "source": "./plan-build", "description": "Opus plans, Sonnet builds, Opus reviews" },
+    { "name": "usage-dashboard", "source": "./usage-dashboard", "description": "Live usage pane and status line" }
+  ]
+}
